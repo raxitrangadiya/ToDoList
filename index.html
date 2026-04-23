@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raxit - Skill Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div class="header-top">
+        <h1 class="app-title">Raxit</h1>
+        <p class="app-subtitle">24-week skill tracker</p>
+      </div>
+      <div class="header-controls">
+        <button id="theme-toggle" class="theme-toggle" title="Toggle dark mode">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <select id="format-sel" class="format-select">
+          <option value="weekly">Weekly</option>
+          <option value="monthly">Monthly</option>
+          <option value="daily">Daily</option>
+        </select>
+        <button id="reset-btn" class="btn btn-ghost btn-destructive" title="Reset all progress">↺ Reset</button>
+      </div>
+    </header>
+
+    <div class="stats-section">
+      <div class="stats-row" id="stats-row"></div>
+    </div>
+
+    <div class="modal-wrap" id="modal-wrap">
+      <div class="modal">
+        <h3 id="modal-title">Edit task</h3>
+        <input id="modal-text" placeholder="Task description">
+        <select id="modal-tag">
+          <option value="new">New skill</option>
+          <option value="up">Upgrade</option>
+          <option value="ap">Apply</option>
+          <option value="iv">Interview</option>
+          <option value="dsa">Daily DSA</option>
+        </select>
+        <div class="modal-btns">
+          <button class="btn btn-cancel" id="btn-cancel">Cancel</button>
+          <button class="btn btn-save" id="btn-save">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <main class="content-area">
+      <div id="timeline-container"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
